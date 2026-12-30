@@ -57,3 +57,4 @@ template
 build
 node_modules
 .docusaurus
+/static/manifest.json
