@@ -83,7 +83,7 @@ La commande `expr` va indiquer si la chaîne demandée débute par l'argument in
 
 __Exemples__
 
-```shel
+```shell
 Prompt> expr "abcd" : "f" # affiche "0" ("abcd" ne commence pas par "f") 
 Prompt> expr "abcd" : "a" # affiche "1" ("abcd" commence par "a") 
 Prompt> expr "abcd" : "ab" # affiche "2" ("abcd" commence par "ab") 

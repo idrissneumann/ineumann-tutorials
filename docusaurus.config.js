@@ -6,6 +6,8 @@ const config = {
     onBrokenLinks: 'throw',
     markdown: {hooks: {onBrokenMarkdownLinks: 'warn'}},
     favicon: 'img/favicon.ico',
+    // The settings of the container
+    scripts: ['/config.js'],
 
     plugins: [
         [
@@ -34,7 +36,10 @@ const config = {
             /** @type {import('@docusaurus/preset-classic').Options} */
             ({
                 docs: {
-                    sidebarPath: require.resolve('./sidebars.js')
+                    sidebarPath: require.resolve('./sidebars.js'),
+                    // The contact page is not a tutorial
+                    sidebarItemsGenerator: async ({defaultSidebarItemsGenerator, ...args}) =>
+                        (await defaultSidebarItemsGenerator(args)).filter((item) => item.id !== 'contact'),
                 },
                 blog: {
                     blogSidebarCount: 15,
@@ -117,31 +122,49 @@ const config = {
                 },
             ],
             navbar: {
-                title: 'Tutoriels',
+                title: 'Idriss Neumann',
                 logo: {
                     alt: 'ineumann-logo',
                     src: 'img/ineumann-logo.png',
                 },
+                // The icons are CSS masks, by className (src/css/custom.css)
                 items: [
                     {
-                        to: '/docs/cv',
-                        label: 'CV',
+                        to: '/docs',
+                        label: 'Tutoriels',
                         position: 'left',
+                        activeBaseRegex: '^/docs(?!/(cv|contact))',
+                        className: 'in-nav-ic in-nav-ic-tutorials',
                     },
                     {
                         to: '/blog',
                         label: 'Blog',
                         position: 'left',
+                        className: 'in-nav-ic in-nav-ic-blog',
                     },
                     {
-                        to: 'https://www.comwork.io',
-                        label: 'Comwork.io',
-                        position: 'right',
+                        to: '/docs/cv',
+                        label: 'CV',
+                        position: 'left',
+                        className: 'in-nav-ic in-nav-ic-cv',
                     },
                     {
+                        to: '/docs/contact',
+                        label: 'Contact',
+                        position: 'left',
+                        className: 'in-nav-ic in-nav-ic-contact',
+                    },
+                    {
+                        href: 'https://www.youtube.com/channel/UCC2MNPcLGd_yrfwdEFvnByg',
                         label: 'YouTube',
-                        to: 'https://www.youtube.com/channel/UCC2MNPcLGd_yrfwdEFvnByg',
-                        position: 'right'
+                        position: 'right',
+                        className: 'in-nav-ic in-nav-ic-videos',
+                    },
+                    {
+                        href: 'https://www.cwcloud.tech',
+                        label: 'cwcloud.tech',
+                        position: 'right',
+                        className: 'in-nav-ic in-nav-ic-cloud in-nav-cta',
                     },
                 ],
             },
@@ -149,19 +172,31 @@ const config = {
                 style: 'dark',
                 links: [
                     {
-                        title: 'Comwork',
+                        title: 'Sur ce site',
                         items: [
-                            {
-                                label: 'Comwork',
-                                to: 'https://www.comwork.io',
-                            },
-                            {
-                                label: 'YouTube',
-                                to: 'https://www.youtube.com/channel/UCC2MNPcLGd_yrfwdEFvnByg',
-                            },
+                            {label: 'Tutoriels', to: '/docs'},
+                            {label: 'Blog', to: '/blog'},
+                            {label: 'CV', to: '/docs/cv'},
+                            {label: 'Contact', to: '/docs/contact'},
+                        ],
+                    },
+                    {
+                        title: 'Ailleurs',
+                        items: [
+                            {label: 'CWCloud', href: 'https://www.cwcloud.tech'},
+                            {label: 'Comwork', href: 'https://www.comwork.io'},
+                            {label: 'YouTube', href: 'https://www.youtube.com/channel/UCC2MNPcLGd_yrfwdEFvnByg'},
                             {
                                 html: `<img src="https://api.cwcloud.tech/v1/tracker/img/ineumann.fr" style="display: none"></img>`
                             },
+                        ],
+                    },
+                    {
+                        title: 'Me suivre',
+                        items: [
+                            {label: 'LinkedIn', href: 'https://www.linkedin.com/in/idrissneumann'},
+                            {label: 'GitHub', href: 'https://github.com/idrissneumann'},
+                            {label: 'Stack Overflow', href: 'https://stackoverflow.com/users/2900196'},
                         ],
                     },
                 ],
@@ -170,7 +205,7 @@ const config = {
             prism: {
                 theme: require('prism-react-renderer').themes.github,
                 darkTheme: require('prism-react-renderer').themes.dracula,
-                additionalLanguages: ['java']
+                additionalLanguages: ['bash', 'java', 'makefile', 'sql']
             },
         }),
 };

@@ -5,6 +5,9 @@ services:
     restart: always
     container_name: ineumann_tutorials
     image: rg.fr-par.scw.cloud/ineumann-yrnma5/ineumann_tutorials:${VERSION}
+    environment:
+      - CWCLOUD_API_URL=${CWCLOUD_API_URL:-https://api.cwcloud.tech}
+      - CWCLOUD_CONTACT_FORM_ID=${CWCLOUD_CONTACT_FORM_ID:-}
     networks:
       - ineumann_tutorials
     ports:

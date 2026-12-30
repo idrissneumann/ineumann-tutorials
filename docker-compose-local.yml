@@ -3,5 +3,8 @@ version: '3.3'
 services:
   ineumann_tutorials:
     build: .
+    environment:
+      - CWCLOUD_API_URL=${CWCLOUD_API_URL:-https://api.cwcloud.tech}
+      - CWCLOUD_CONTACT_FORM_ID=${CWCLOUD_CONTACT_FORM_ID:-}
     ports:
       - "3000:80"

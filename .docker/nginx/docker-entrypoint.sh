@@ -2,13 +2,10 @@
 set -e
 
 if [ "$1" = "nginx" ]; then
-    defined_envs=$(printf '${%s} ' $(env | cut -d= -f1))
-    front_app_path="/usr/share/nginx/html"
-    for file in $(find "${front_app_path}" -type f -name 'config*.js' -o -name 'env*.js' -o -name 'index.html')
-    do
-        envsubst "$defined_envs" < $file > ${file}.tmp
-        mv ${file}.tmp $file
-    done
+    # Only the settings: the pages have shell variables to show, such as $HOME
+    config="/usr/share/nginx/html/config.js"
+    envsubst '${CWCLOUD_API_URL} ${CWCLOUD_CONTACT_FORM_ID}' < "${config}" > /tmp/config.js
+    cat /tmp/config.js > "${config}"
 fi
 
 exec "$@"

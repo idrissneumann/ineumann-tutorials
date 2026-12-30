@@ -8,29 +8,19 @@ RUN npm i -g pnpm
 
 WORKDIR /ineumann-tutorials
 
-COPY .docker/docusaurus/package.json .docker/docusaurus/pnpm-lock.yaml .docker/docusaurus/pnpm-workspace.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 
-RUN pnpm install --frozen-lockfile && \
-    rm -rf docs/* blog && \
-    mkdir -p static/img static/cv
+RUN pnpm install --frozen-lockfile
 
-COPY .docker/docusaurus/docusaurus.config.js .
-COPY .docker/docusaurus/sidebars.js .
-COPY img/ineumann-logo.png static/img/ineumann-logo.png
-COPY img/favicon.ico static/img/favicon.ico
-COPY .docker/docusaurus/custom.css src/css/custom.css
-COPY .docker/docusaurus/index.js src/pages/index.js
+COPY . .
 
-COPY . docs/
-
-RUN rm -rf docs/ci && \
-    mv docs/blog ./blog && \
-    mv docs/img/authors ./static/img && \
-    mv docs/cv/*.pdf ./static/cv && \
-    pnpm run build
+RUN pnpm run build
 
 # Stage run
 FROM nginx:${NGINX_VERSION} AS doc
+
+ENV CWCLOUD_API_URL=https://api.cwcloud.tech \
+    CWCLOUD_CONTACT_FORM_ID=
 
 COPY .docker/nginx/default.conf /etc/nginx/conf.d/default.conf
 
