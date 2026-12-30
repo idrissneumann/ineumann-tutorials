@@ -8,9 +8,9 @@ RUN npm i -g pnpm
 
 WORKDIR /ineumann-tutorials
 
-COPY .docker/docusaurus/package.json .
+COPY .docker/docusaurus/package.json .docker/docusaurus/pnpm-lock.yaml .docker/docusaurus/pnpm-workspace.yaml ./
 
-RUN pnpm install && \
+RUN pnpm install --frozen-lockfile && \
     rm -rf docs/* blog && \
     mkdir -p static/img static/cv
 

@@ -1,0 +1,6 @@
+# Only the settings of pnpm: there is no other member.
+allowBuilds:
+  core-js: true
+# Docusaurus 3.10 doesn't build with the newer ones.
+overrides:
+  webpack: 5.105.0
