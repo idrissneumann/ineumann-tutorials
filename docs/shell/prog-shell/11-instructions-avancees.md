@@ -1,3 +1,9 @@
+---
+title: "Instructions avancées en Shell"
+sidebar_label: "Les instructions avancées"
+description: "Inclure un script, gérer les signaux, évaluer une expression, créer des canaux d'entrées/sorties et gérer les options en Shell."
+---
+
 # Les instructions avancées
 
 ## L'inclusion de script dans un script

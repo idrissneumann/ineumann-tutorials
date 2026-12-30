@@ -1,3 +1,7 @@
+---
+description: "La différence entre un mock et un bouchon, l'injection de dépendances et les frameworks de mocks en Java."
+---
+
 # Généralités sur les mocks
 
 ## Qu'est-ce qu'un mock ? Quelle est la différence entre un bouchon et un mock ?

@@ -1,3 +1,7 @@
+---
+description: "Bonnes pratiques pour les scripts Bash : protéger ses opérandes, boucler sur une sortie de commande, éviter les processus inutiles."
+---
+
 # Quelques bonnes pratiques dans l'écriture de scripts en Bash
 
 Ce cours recense un ensemble de rappels et bonnes pratiques à privilégier dans l'écriture de scripts shell généralement implémentés en Bash. Il a été rédigé à partir d'erreurs couramment rencontrées au travail ou encore sur différents forums.

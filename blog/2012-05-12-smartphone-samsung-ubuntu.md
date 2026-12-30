@@ -11,7 +11,7 @@ Cette manipulation a été testée sous Ubuntu 12.04 pour un smartphone Samsung 
 
 Attention pour les libristes : MTP est un protocole de Microsoft soumis à une licence propriétaire bien que les spécifications aient été publiées dans le cadre du protocole USB. Bien entendu, les opérations qui vont suivre n'entraîneront aucun coût mais il est préférable de savoir ce que vous faites.
 
-# Installation des packages
+## Installation des packages
 
 Tout d'abord, mettre à jour la liste des dépôts si ceci n'a pas été effectué récemment :
 
@@ -27,7 +27,7 @@ sudo apt-get install mtp-tools mtpfs
 
 Les packages nécessaires pour pouvoir monter correctement votre appareil.
 
-# Création du point de montage
+## Création du point de montage
 
 Créer ensuite un répertoire quelconque qui devra rester vide et servir de point de montage. Par exemple :
 
@@ -35,7 +35,7 @@ Créer ensuite un répertoire quelconque qui devra rester vide et servir de poin
 mkdir ~/samsung
 ```
 
-# Montage de l'appareil
+## Montage de l'appareil
 
 Branchez votre appareil en USB puis exécutez la commande suivante :
 
@@ -53,7 +53,7 @@ Exemple de script :
 sudo mtpfs -o allow_other ~/samsung
 ```
 
-# Démontage du périphérique
+## Démontage du périphérique
 
 Une fois que vous souhaitez débrancher votre périphérique, fermez tous les programmes qui lisent ou écrivent sur le point de montage (shell, navigateur de fichier, etc) et exécutez la commande suivante en étant placé en dehors du point de montage :
 

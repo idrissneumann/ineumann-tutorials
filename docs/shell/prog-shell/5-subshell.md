@@ -1,3 +1,9 @@
+---
+title: "La sous-exécution de commandes en Shell"
+sidebar_label: "La « sous-exécution »"
+description: "Remplacer une commande par son résultat dans un script Shell avec la sous-exécution."
+---
+
 # La « sous-exécution »
 
 La « sous-exécution » de commande est un des mécanismes les plus importants en Shell. Il permet de remplacer, lors de l'exécution du programme, une partie du script par le __texte qu'une commande affiche normalement à l'écran__.

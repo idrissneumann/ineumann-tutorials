@@ -1,3 +1,9 @@
+---
+title: "Liens utiles sur la programmation Shell"
+sidebar_label: "Liens utiles"
+description: "Des liens pour approfondir la programmation Shell."
+---
+
 # Liens utiles
 
 Voici quelques liens qui vous permettront d'approfondir vos connaissances dans la programmation Shell ou encore de vous entraîner :

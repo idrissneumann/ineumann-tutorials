@@ -1,3 +1,7 @@
+---
+description: "Les tutoriels d'Idriss Neumann, en licence libre : programmation Shell et Bash, tests en Java, conception de bases de données avec MERISE, méthodes agiles et Scrum."
+---
+
 # Tutoriels
 
 Les licences sont précisées pour chacun des tutoriels. Lorsque ce n'est pas le cas, il s'agit de la licence [![cc-by-nc-sa](./img/cc-by-nc-sa.png)](https://creativecommons.org/licenses/by-nc-sa/3.0/deed.fr).

@@ -1,3 +1,7 @@
+---
+description: "Installer Mockito, créer un mock, prédire le résultat d'une méthode, vérifier ses appels, utiliser les annotations, les ArgumentCaptor et les espions."
+---
+
 # Le framework Mockito
 
 ## Comment installer Mockito ?
@@ -613,12 +617,12 @@ Pour créer un captor sur un paramètre de type `List<?>`, il faut privilégier 
 ArgumentCaptor<List<String>> captor;
 ```
 
-Voir [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito/#comment-utiliser-les-annotations-avec-mockito-) pour en savoir plus.
+Voir [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-utiliser-les-annotations-avec-mockito-) pour en savoir plus.
 
 ---
 
-* 🇫🇷 [Comment faire une assertion sur l'appel d'une méthode avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito/#comment-faire-une-assertion-sur-lappel-dune-m%C3%A9thode-avec-mockito-)
-* 🇫🇷 [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito/#comment-utiliser-les-annotations-avec-mockito-)
+* 🇫🇷 [Comment faire une assertion sur l'appel d'une méthode avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-faire-une-assertion-sur-lappel-dune-m%C3%A9thode-avec-mockito-)
+* 🇫🇷 [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-utiliser-les-annotations-avec-mockito-)
 
 ## Qu'est-ce qu'un « spy » (espion) ?
 
@@ -642,8 +646,8 @@ Il suffit ensuite de prédire les méthodes pour lesquelles on souhaite modifier
 
 * 🇫🇷 [Qu'est-ce qu'un mock ? Quelle est la différence entre un bouchon et un mock ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/generalites#quest-ce-quun-mock--quelle-est-la-diff%C3%A9rence-entre-un-bouchon-et-un-mock-)
 * 🇫🇷 [Comment prédire le résultat d'une méthode via Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-pr%C3%A9dire-le-r%C3%A9sultat-dune-m%C3%A9thode-via-mockito-)
-* 🇫🇷 [Comment faire une assertion sur l'appel d'une méthode avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito/#comment-faire-une-assertion-sur-lappel-dune-m%C3%A9thode-avec-mockito-)
-* 🇫🇷 [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito/#comment-utiliser-les-annotations-avec-mockito-)
+* 🇫🇷 [Comment faire une assertion sur l'appel d'une méthode avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-faire-une-assertion-sur-lappel-dune-m%C3%A9thode-avec-mockito-)
+* 🇫🇷 [Comment utiliser les annotations avec Mockito ?](https://www.ineumann.fr/docs/java/faq-tests/mocks/mockito#comment-utiliser-les-annotations-avec-mockito-)
 
 ## Comment simplifier l'injection de dépendances avec des mocks avec l'annotation @InjectMocks ?
 

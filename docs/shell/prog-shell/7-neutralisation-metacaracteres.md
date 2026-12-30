@@ -1,3 +1,9 @@
+---
+title: "Neutraliser les métacaractères en Shell"
+sidebar_label: "Neutralisation des métacaractères"
+description: "Neutraliser les métacaractères du Shell avec le backslash, l'apostrophe et le double-guillemet."
+---
+
 # Neutralisation des métacaractères
 
 Certains caractères alphanumériques du Shell ont une signification particulière.

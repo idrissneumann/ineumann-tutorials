@@ -1,3 +1,7 @@
+---
+description: "Cours pour s'initier à la conception d'une base de données relationnelle avec MERISE : règles de gestion, dictionnaire des données, dépendances fonctionnelles, MCD et MLD."
+---
+
 # Initiation à la conception de bases de données relationnelles avec MERISE
 
 Ce cours est conçu pour ceux qui souhaitent s'initier rapidement à la conception d'une base de données relationnelle à l'aide de la méthode d'analyse MERISE. Il est en rapport direct avec le programme de certaines formations d'études supérieures comme le BTS Informatique de Gestion ou encore le DUT informatique.

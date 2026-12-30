@@ -1,3 +1,7 @@
+---
+description: "Installer DBUnit, ouvrir une connexion, charger une base à partir d'un dataset et exporter son contenu dans des tests Java."
+---
+
 # L'extension DBUnit
 
 ## Qu'est-ce que DBUnit ?

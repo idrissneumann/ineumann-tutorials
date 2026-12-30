@@ -1,3 +1,7 @@
+---
+description: "Cours complet de programmation Shell, bonnes pratiques en Bash et exercices corrigés."
+---
+
 # Cours sur le shell
 
 * [Cours complet sur la programmation Shell](./prog-shell/README.md)

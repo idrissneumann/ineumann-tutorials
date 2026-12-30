@@ -7,11 +7,11 @@ tags: [c, c++, java, linux, shell, gcc, make, ubuntu, fedora, centos, rhel]
 hide_table_of_contents: false
 ---
 
-# Introduction
+## Introduction
 
 GCC signifie « _Gnu Compiler Collection_ », il s'agit d'un compilateur libre créé par le projet GNU. Il rassemble une panoplie de logiciels libres intégrés capables de compiler pour divers langages de programmation, dont le C, C++, Objective-C... GCC est à l'origine de la plupart des logiciels libres et est étroitement lié au noyau Linux. Il a été aussi porté sur quelques plateformes pour Windows comme MinGW qui est utilisé sur certains IDE comme Code::Blocks ou Dev C++.
 
-# Installer `gcc`, `g++`, et `make`
+## Installer `gcc`, `g++`, et `make`
 
 Pour Ubuntu/Debian :
 
@@ -36,7 +36,7 @@ root\'s password :
 
 Pour les autres distributions, renseignez-vous sur les différents paquets à installer et sur l'utilisation de votre gestionnaire des paquets.
 
-# Compiler en C avec `gcc`
+## Compiler en C avec `gcc`
 
 Pour compiler un seul fichier .c :
 
@@ -70,7 +70,7 @@ Remarques :
 * Pour afficher les warnings, il faut utiliser certaines options comme `-Wall`, `-Wextra`... voir la documentation de GCC ou la manpage de ce dernier.
 * L'option `-c` indique à GCC de ne pas linker, vous n'aurez pas de fichier.o, exemple : `gcc -c main.c -o nom_du_programme`.
 
-# Compiler en C++ avec `g++` et en java avec `javac`
+## Compiler en C++ avec `g++` et en java avec `javac`
 
 Pour compiler en C++, il s'agit exactement du même processus sauf qu'il faut remplacer la commande `gcc` par `g++` dans les commandes de compilation.
 
@@ -88,7 +88,7 @@ javac nom_du_fichier.java
 java NomProgramme
 ```
 
-# Compiler ses projet avec make
+## Compiler ses projet avec make
 
 Vous devez créer un fichier nommé `Makefile` dans le répertoire des sources afin de pouvoir utiliser la commande `make`. Il s'agit du fichier d'instruction dans lequel vous écrirez les commandes qui doivent être exécutée par la commande `make`.
 

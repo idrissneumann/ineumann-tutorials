@@ -1,3 +1,4 @@
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Icon from '@site/src/components/Icon';
@@ -26,9 +27,47 @@ const TUTORIALS = [
   {icon: 'users', topic: 'Divers', title: 'Présentation des méthodes agiles et Scrum', to: '/docs/divers/agile_scrum'},
 ];
 
+const SITE = 'https://www.ineumann.fr/';
+
+// For the search engines: who the site is about
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${SITE}#person`,
+      name: 'Idriss Neumann',
+      url: SITE,
+      image: `${SITE}img/authors/idriss-neumann.jpeg`,
+      jobTitle: 'CEO',
+      worksFor: {'@type': 'Organization', name: 'CWCloud', url: 'https://www.cwcloud.tech'},
+      knowsAbout: ['Systèmes distribués', 'Cloud', 'SRE', 'DevOps', 'Microservices'],
+      sameAs: [
+        'https://www.linkedin.com/in/idrissneumann',
+        'https://github.com/idrissneumann',
+        'https://stackoverflow.com/users/2900196',
+        'https://www.youtube.com/channel/UCC2MNPcLGd_yrfwdEFvnByg',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE}#website`,
+      name: 'Idriss Neumann',
+      url: SITE,
+      inLanguage: 'fr',
+      publisher: {'@id': `${SITE}#person`},
+    },
+  ],
+};
+
 export default function Home() {
   return (
-    <Layout title="Accueil" description="Page personnelle d'Idriss Neumann : tutoriels, articles de blog et CV">
+    <Layout
+      title="Tutoriels, blog et CV"
+      description="Page personnelle d'Idriss Neumann, ingénieur en systèmes distribués, cloud et SRE/DevOps : tutoriels Shell, Java et bases de données, articles de blog et CV.">
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(JSON_LD)}</script>
+      </Head>
       <header className="in-hero">
         <div className="container in-hero-inner">
           <div>

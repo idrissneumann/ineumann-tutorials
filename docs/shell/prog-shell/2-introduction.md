@@ -1,3 +1,9 @@
+---
+title: "Introduction à la programmation Shell"
+sidebar_label: "Introduction"
+description: "Pourquoi programmer en Shell ? Présentation de l'interpréteur de commandes et conventions du cours."
+---
+
 # Introduction
 
 Le Shell est un interpréteur de commande. Il ne fait pas partie du système d'exploitation UNIX et c'est la raison pour laquelle il porte ce nom « coquille », qui indique son état détaché du « noyau » Unix. Son rôle est d'analyser la commande tapée afin de faire réagir le système pour qu'il réponde aux besoins de l'utilisateur. C'est le premier langage de commandes développé sur Unix par Steve Bourne.

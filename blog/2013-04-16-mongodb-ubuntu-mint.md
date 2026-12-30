@@ -11,7 +11,7 @@ Cet article traite de l'installation de MongoDB via les dépôts sous Ubuntu. Mo
 
 Ces manipulations ont été effectuées sous Ubuntu 12.04 LTS.
 
-# Installation
+## Installation
 
 __1/__ Exécuter les commandes suivantes :
 
@@ -46,7 +46,7 @@ __5/__ Lancer le service :
 sudo service mongodb start
 ```
 
-# Utilisation
+## Utilisation
 
 Lancer le client MongoDB :
 

@@ -1,3 +1,9 @@
+---
+title: "Tests en Java : généralités"
+sidebar_label: "Généralités"
+description: "Pourquoi écrire des tests ? Tests unitaires et d'intégration, couverture de code, intégration continue et TDD."
+---
+
 
 # Généralités
 

@@ -1,3 +1,9 @@
+---
+title: "Les fonctions en Shell"
+sidebar_label: "Les fonctions"
+description: "Écrire des fonctions en Shell : passage et renvoi de valeurs, portée des variables et imbrication."
+---
+
 # Les fonctions
 
 ## Introduction

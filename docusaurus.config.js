@@ -3,6 +3,8 @@ const config = {
     tagline: 'Page personnelle d\'Idriss Neumann',
     url: 'https://www.ineumann.fr',
     baseUrl: '/',
+    // The address that nginx answers without a redirect: the canonical links and the sitemap need the same one.
+    trailingSlash: false,
     onBrokenLinks: 'throw',
     markdown: {hooks: {onBrokenMarkdownLinks: 'warn'}},
     favicon: 'img/favicon.ico',
@@ -56,6 +58,12 @@ const config = {
                         },
                     },
                 },
+                // Without the pages that only repeat the others (.docker/nginx/default.conf)
+                sitemap: {
+                    changefreq: null,
+                    priority: null,
+                    ignorePatterns: ['/search', '/blog/archive', '/blog/authors', '/blog/tags', '/blog/authors/**', '/blog/tags/**', '/blog/page/**'],
+                },
                 theme: {
                     customCss: require.resolve('./src/css/custom.css'),
                 },
@@ -71,55 +79,16 @@ const config = {
                 disableSwitch: true,
                 respectPrefersColorScheme: false,
             },
+            image: 'img/og-image.png',
+            // Docusaurus adds the title, the description and the address of each page
             metadata: [
-                {
-                    name: 'description',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
-                {
-                    name: 'keywords',
-                    content: 'Idriss, Neumann, Tutoriel, Linux, Shell, Bash, Java, Agile, Scrum, Kanban'
-                },
-                {
-                    property: 'og:image',
-                    content: 'img/ineumann-logo.png'
-                },
-                {
-                    property: 'og:image:width',
-                    content: '300'
-                },
-                {
-                    property: 'og:image:height',
-                    content: '300'
-                },
-                {
-                    property: 'og:site_name',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
-                {
-                    property: 'og:description',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
-                {
-                    property: 'og:url',
-                    content: 'https://www.ineumann.fr'
-                },
-                {
-                    property: 'twitter:card',
-                    content: 'canonical'
-                },
-                {
-                    property: 'twitter:description',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
-                {
-                    property: 'twitter:title',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
-                {
-                    property: 'og:type',
-                    content: 'Page personnelle d\'Idriss Neumann'
-                },
+                {name: 'keywords', content: 'Idriss, Neumann, Tutoriel, Linux, Shell, Bash, Java, Agile, Scrum, Kanban, MERISE, DevOps, SRE, Cloud'},
+                {name: 'author', content: 'Idriss Neumann'},
+                {property: 'og:site_name', content: 'Idriss Neumann'},
+                {property: 'og:type', content: 'website'},
+                {property: 'og:image:width', content: '1200'},
+                {property: 'og:image:height', content: '630'},
+                {property: 'og:image:alt', content: 'Idriss Neumann, tutoriels, articles de blog et CV'},
             ],
             navbar: {
                 title: 'Idriss Neumann',

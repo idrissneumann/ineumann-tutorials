@@ -1,3 +1,9 @@
+---
+title: "Les paramètres d'un script Shell"
+sidebar_label: "Les paramètres"
+description: "Récupérer, décaler et réaffecter les paramètres d'un script Shell, et utiliser le séparateur de champs internes."
+---
+
 # Les paramètres
 
 Un paramètre, appelé aussi « argument », est un élément (chaîne de caractères) situé entre le nom du programme et la touche « Entrée » qui active le programme. Il s'agit en général d'éléments que le programme ne connaît pas à l'avance et dont il a évidemment besoin pour travailler. Ces éléments peuvent être nécessaires au programme pour son bon fonctionnement (`cp fic1 fic2`), ou facultatifs pour lui demander une variation dans son travail, c'est-à-dire un travail « optionnel » (`ls -l`).

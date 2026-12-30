@@ -1,3 +1,9 @@
+---
+title: "Exemples de scripts Shell"
+sidebar_label: "Exemples divers"
+description: "Exemples de scripts Shell : vérifier un fichier, un nombre, une autorisation d'accès ou les membres d'un groupe."
+---
+
 ## Exemples divers
 
 ### Afficher une phrase sans que le curseur passe à la ligne suivante

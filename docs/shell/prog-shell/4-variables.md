@@ -1,3 +1,9 @@
+---
+title: "Les variables en Shell"
+sidebar_label: "Les variables"
+description: "Affectation, tableaux, substitution, saisie, protection, suppression, visibilité et typage des variables en Shell."
+---
+
 # Les variables
 
 Il n'est pas de langage sans variable. Une variable sert à mémoriser une information afin de la réutiliser ultérieurement. Elles sont créées par le programmeur au moment où il en a besoin. Il n'a pas besoin de les déclarer d'un type particulier et peut en créer quand il veut, où il veut.

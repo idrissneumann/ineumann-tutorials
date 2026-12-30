@@ -1,3 +1,7 @@
+---
+description: "Installer JUnit, écrire un cas de test, des assertions, des pré et post conditions, et utiliser un contexte Spring dans une classe de test."
+---
+
 # Le framework JUnit
 
 ## Qu'est-ce que JUnit ?

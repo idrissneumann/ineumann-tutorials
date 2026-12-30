@@ -13,7 +13,7 @@ Parmi l'un des plus en vogue, se trouve Cassandra maintenu par la fondation Apac
 
 L'avantage ici est que le serveur Cassandra sera automatiquement configuré correctement. Ces manipulations ont été effectuées sous Ubuntu 12.04 LTS.
 
-# Installation
+## Installation
 
 __1/__ Ajouter les lignes suivantes au fichier `/etc/apt/sources.list` (en root)
 
@@ -49,7 +49,7 @@ __5/__ Démarrer le service :
 sudo service cassandra start
 ```
 
-# Utilisation
+## Utilisation
 
 __1/__ Lancer le client cassandra :
 
@@ -94,7 +94,7 @@ __5/__ Récupérer des entrées :
 Returned 3 results.
 ```
 
-# Impossible de lancer Cassandra
+## Impossible de lancer Cassandra
 
 Vous avez une erreur similaire à celle ci-dessous ?
 

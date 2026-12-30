@@ -1,3 +1,9 @@
+---
+title: "AssertJ et les autres extensions de JUnit"
+sidebar_label: "Autres extensions"
+description: "Comment écrire des assertions plus modernes avec AssertJ dans des tests JUnit."
+---
+
 # Autres extensions 
 
 ## Comment faire des assertions plus modernes avec AssertJ ?

@@ -1,3 +1,9 @@
+---
+title: "Licence du cours de Shell"
+sidebar_label: "Licence"
+description: "La licence du cours de programmation Shell."
+---
+
 # Licence
 
 Permission est accordée de copier, distribuer et/ou modifier le contenu de ce document selon les termes de la « Licence de Documentation Libre GNU » (GNU Free Documentation License), version 1.1 ou toute version ultérieure publiée par la Free Software Foundation.

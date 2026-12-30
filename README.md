@@ -58,3 +58,5 @@ Le conteneur lit ces variables d'environnement à son démarrage :
 |---|---|---|
 | `CWCLOUD_CONTACT_FORM_ID` | L'identifiant du formulaire de contact CWCloud | vide : le formulaire dit qu'il n'est pas configuré |
 | `CWCLOUD_API_URL` | L'adresse de l'API de CWCloud | `https://api.cwcloud.tech` |
+
+La version du site est dans le fichier `VERSION`. La CI la publie dans `/manifest.json`, avec le dernier commit.

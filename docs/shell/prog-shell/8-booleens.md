@@ -1,3 +1,9 @@
+---
+title: "Les tests et contrôles booléens en Shell"
+sidebar_label: "Les contrôles booléens"
+description: "La commande test en Shell : tests sur les fichiers, les chaînes de caractères et les valeurs numériques."
+---
+
 # Les contrôles booléens
 
 ## Introduction

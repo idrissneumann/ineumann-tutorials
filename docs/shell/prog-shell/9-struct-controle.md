@@ -1,3 +1,9 @@
+---
+title: "Les structures de contrôle en Shell"
+sidebar_label: "Les structures de contrôles"
+description: "Alternatives, choix multiples, boucles, interruptions et menus dans un script Shell."
+---
+
 # Les structures de contrôles
 
 ## Introduction

@@ -1,3 +1,9 @@
+---
+title: "Remerciements du cours de Shell"
+sidebar_label: "Remerciements"
+description: "Les remerciements des auteurs du cours de programmation Shell."
+---
+
 # Remerciements
 
 Nous tenons beaucoup à remercier [ClaudeLELOUP](https://www.developpez.net/forums/u124512/claudeleloup/) pour son travail de relecture orthographique.

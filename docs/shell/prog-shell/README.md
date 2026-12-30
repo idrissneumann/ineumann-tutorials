@@ -1,3 +1,9 @@
+---
+title: "Cours complet de programmation Shell"
+sidebar_label: "La programmation Shell"
+description: "Cours complet de programmation Shell, pour Bourne Shell, Korn Shell et Bash : variables, paramètres, tests, boucles, fonctions et exemples."
+---
+
 # La programmation Shell
 
 Cet article est un cours complet sur l'apprentissage de la programmation Shell.

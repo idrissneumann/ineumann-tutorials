@@ -1,3 +1,9 @@
+---
+title: "Éléments de base du langage Shell"
+sidebar_label: "Éléments de base du langage"
+description: "L'affichage, les commentaires, le débogueur et le choix de l'interpréteur dans un script Shell."
+---
+
 # Éléments de base du langage
 
 ## L'affichage

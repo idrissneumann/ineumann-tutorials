@@ -1,3 +1,9 @@
+---
+title: "FAQ sur les tests en Java"
+sidebar_label: "FAQ tests"
+description: "Les questions fréquentes sur les tests en Java : tests unitaires et d'intégration, JUnit, DBUnit, AssertJ, Mockito, Jenkins, JMeter et Selenium."
+---
+
 # FAQ tests
 
 Cette FAQ (pour « _foire aux questions_ ») a été réalisée à partir des questions fréquemment posées sur les forums de developpez.com et de l'expérience personnelle des auteurs.

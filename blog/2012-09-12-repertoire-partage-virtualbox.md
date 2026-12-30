@@ -7,11 +7,11 @@ tags: [virtualbox, linux]
 hide_table_of_contents: false
 ---
 
-# Introduction
+## Introduction
 
 VirtualBox est un gestionnaire de machines virtuelles, sur les hôtes Windows, GNU/Linux 32 et 64 bits et Mac OS X supportant de nombreux systèmes dont Windows (dont Vista), Linux, OpenSolaris, FreeBSD comme systèmes invités. Elle a été créée par InnoTek (ancienne compagnie allemande de logiciels qui a ensuite été rachetée par Sun elle-même rachetée par Oracle).
 
-# Création du dossier de partage
+## Création du dossier de partage
 
 Cette manipulation a été testée pour 4 distributions distinctes  (Fedora 6 et 7, Mandriva spring 2008 et Ubuntu 7.10) comme systèmes invités, avec la version 1.6.2 de VirtualBox sous Windows Vista basic. Depuis, il est possible que cela ait évolué ...
 

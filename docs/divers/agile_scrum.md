@@ -1,3 +1,7 @@
+---
+description: "Présentation des méthodes agiles et de Scrum : le manifeste agile, les rôles, l'exemple d'un sprint, les avantages et les inconvénients."
+---
+
 # Présentation des méthodes agiles et Scrum
 
 Cette présentation a pour but de sensibiliser les consultants et futurs informaticiens à la gestion de projet à l'aide des méthodes agiles ainsi qu'aux bonnes pratiques de développements dans un contexte agile. Elle a aussi pour but de présenter leurs avantages et inconvénients par rapport à d'autres méthodes de gestion de projet à l'exemple du cycle en V.

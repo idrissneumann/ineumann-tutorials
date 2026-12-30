@@ -1,3 +1,9 @@
+---
+title: "Jenkins, JMeter et Selenium"
+sidebar_label: "D'autres outils"
+description: "Présentation de Jenkins, d'Apache JMeter et de Selenium, des outils pour les tests en Java."
+---
+
 # D'autres outils
 
 ## Qu'est-ce que Jenkins ? (et Hudson)

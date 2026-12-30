@@ -15,7 +15,7 @@ Dans ce billet je vais énumérer quelques commandes utiles pour faire les opér
 
 ---
 
-# Compression d'une vidéo en mp4
+## Compression d'une vidéo en mp4
 
 ```shell
 ffmpeg -i input.mkv -vcodec libx265 -crf 28 output.mp4
@@ -23,7 +23,7 @@ ffmpeg -i input.mkv -vcodec libx265 -crf 28 output.mp4
 
 Vous pouvez avoir envie de compression la taille davantage et pour cela il y a différente méthodes :
 
-## Bitrate
+### Bitrate
 
 ```shell
 ffmpeg -i input.mp4 -b <bitrate> output.mp4
@@ -41,7 +41,7 @@ ffmpeg -i input.mp4 -b 800k output.mp4
 [^2]: un gigaoctet, soit 8 gigabits
 [^3]: 2h46 minutes et 40 secondes
 
-## Constant rate factor
+### Constant rate factor
 
 Une autre option est le réglage du _constant rate factor[^4]_, qui réduit le débit binaire, mais conserve une meilleure qualité. Faites varier le CRF entre 18 et 24 environ: plus il est bas, plus le débit binaire est élevé.
 
@@ -59,9 +59,9 @@ ffmpeg -i input.mp4 -vcodec libx265 -crf 28 output.mp4
 
 [^4]: facteur de débit constant (levier de compression)
 
-# Couper des scènes au montage
+## Couper des scènes au montage
 
-## Couper la ou les premières secondes
+### Couper la ou les premières secondes
 
 ```shell
 ffmpeg -i input.mov -ss 1 -vcodec copy -acodec copy output.mp4
@@ -69,7 +69,7 @@ ffmpeg -i input.mov -ss 1 -vcodec copy -acodec copy output.mp4
 
 Vous pouvez bien sûr remplacer la valeur 1 par une autre pour couper plus de secondes.
 
-## Couper un segment
+### Couper un segment
 
 ```shell
 ffmpeg -i input.mp4 -to 00:07:41 -c copy part1.mp4
@@ -89,7 +89,7 @@ Note: voici une commande aussi pour générer le fichier `files.txt` dynamiqueme
 ls -1|sed "s/\(.*\)/file '\1'/g">files.txt
 ```
 
-# Extraire le son d'une vidéo mp4 en mp3
+## Extraire le son d'une vidéo mp4 en mp3
 
 Dans cet exemple, on extrait le son entre 00:01:30 et 00:03:00 d'une vidéo mp4 au format mp3 :
 
@@ -97,7 +97,7 @@ Dans cet exemple, on extrait le son entre 00:01:30 et 00:03:00 d'une vidéo mp4 
 ffmpeg -i input.mp4 -ss 00:01:30 -to 00:03:00 -vn -acodec libmp3lame -ab 192k output.mp3
 ```
 
-# Insérer une image
+## Insérer une image
 
 ```shell
 ffmpeg -i input.mp4 -i image.jpg -filter_complex \
@@ -113,7 +113,7 @@ Ici on fait durer l'image 18 secondes entre la 296ème seconde et la 124ème (54
 
 Résolution 1920x1080 (il faut que l'image fit cette résolution).
 
-# Changer la résolution de la vidéo
+## Changer la résolution de la vidéo
 
 ```shell
 ffmpeg -i input.mp4 -vf "scale=iw/2:ih/2" output.mp4

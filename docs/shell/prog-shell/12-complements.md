@@ -1,3 +1,9 @@
+---
+title: "Les commandes expr, grep, cut, sort, sed et tr"
+sidebar_label: "Les compléments"
+description: "Compléments du cours de Shell : expr, grep, cut, sort, sed et tr, avec des exemples."
+---
+
 # Les compléments
 
 Le chapitre précédent marquait la fin de l'apprentissage du Shell de base. Il reste néanmoins quelques manques dans le langage, comme « incrémenter une variable » (dans les shells anciens), « récupérer des informations dans un fichier »...

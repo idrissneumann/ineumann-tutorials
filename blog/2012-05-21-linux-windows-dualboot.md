@@ -7,11 +7,11 @@ tags: [linux]
 hide_table_of_contents: false
 ---
 
-# Introduction
+## Introduction
 
 Il existe aujourd'hui plusieurs façons de partitionner ses disques et d'installer Linux. En effet, il existe différents outils de partitionnement plus ou moins évolués et les CD d'installation intègrent de plus en plus leur propre outil de partitionnement. Mais ces manipulations peuvent toujours entraîner un risque de perte de données par l'écrasement de la partition Windows NTFS. Ainsi, cette méthode à été choisie parce qu'elle est assez sûre et simple. Il faut enfin savoir que l'installation de Linux avec tout ce que cela sous entend (téléchargement, gravure, défragmentation, partitionnement, etc) peut s'avérer assez longue, soyez patients.
 
-# Choix d'une distribution
+## Choix d'une distribution
 
 Bien que l'on puisse faire absolument tout à partir de n'importe quelle distribution de Linux, la configuration initiale de celle-ci doit répondre à des besoins précis. Voici les principales distributions au jour d'aujourd'hui classées par catégorie d'utilisation :
 
@@ -26,7 +26,7 @@ Notons également que Fedora sert aussi de vitrine des dernières technologies q
 
 Notons enfin qu'Ubuntu est une distribution dérivée de Debian réservée au grand public. C'est aujourd'hui une des distributions les plus utilisées au monde et est fortement recommandée aux débutants. Une version LTS (Long Term Support) sort environ tous les 3 ans (5 ans pour la version serveur) tandis que les versions habituelles sortent tous les 6 mois.
 
-# Graver un live CD
+## Graver un live CD
 
 Un live CD est un CD à partir duquel on peut booter (démarrer directement sans passer par le ou les OS stockés sur les disques durs). Pour graver un live CD, il faut d'abord télécharger une image ISO de la distribution afin de la graver. Il existe plusieurs modes de téléchargement : les plus répandus se font via FTP ou Torrent (conseillé lorsque les serveurs de téléchargement sont surchargés).
 
@@ -48,7 +48,7 @@ Après avoir testé le livre-CD (sans installer Linux), retournez sous Windows. 
 
 Vous pouvez également, avant de retourner sous Windows, tester Linux à partir du live-CD si il vous propose une options du type « essayer sans rien installer » (ce qui est généralement le cas). Cependant le démarrage de l'OS en live peut s'avérer très long et ceci n'est pas indispensable lors de l'installation de Linux.
 
-# Création d'un espace libre
+## Création d'un espace libre
 
 Avant de partitionner une première fois, il faut impérativement défragmenter ses volumes. Cela est possible à partir du poste de travail ou avec d'autres outils et cela peut prendre aussi un certain temps.
 
@@ -61,7 +61,7 @@ Une fois la défragmentation achevée, vous pouvez commencer le partitionnement 
 
 Vous devez réduire, à l'aide de l'un de ces outils, la partition NTFS en faisant bien attention à ne pas empiéter sur l'espace occupé. Pour une utilisation suffisamment aisée des dernières versions de Linux, prenez une partition d'au moins 15 GO (plus si vous pouvez). Un espace libre sera ensuite créé avec comme taille, l'espace retiré lors du redimensionnement de la partition NTFS. Redémarrez ensuite Windows pour vous assurer qu'il n'y a pas eu de problèmes...
 
-# Installation de Linux
+## Installation de Linux
 
 Insérez maintenant le live CD que vous venez de graver et tester et choisissez le mode « Installation » (ou équivalent). La mise en place de la procédure d'installation peut elle aussi prendre un certain temps, attendez qu'elle se mette en place et poursuivez-la jusqu'à l'étape de partitionnement (jusque-là, c'est assez simple).
 

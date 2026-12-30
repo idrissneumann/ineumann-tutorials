@@ -7,7 +7,7 @@ tags: [linux]
 hide_table_of_contents: false
 ---
 
-# Les répertoires principaux
+## Les répertoires principaux
 
 Voici une liste non exhaustive des répertoires principaux composant l'arborescence sur les différentes distributions Linux :
 
@@ -40,7 +40,7 @@ Voici une liste non exhaustive des répertoires principaux composant l'arboresce
 
 __Remarque :__ cette arborescence peut varier sur d'autres systèmes de type Unix comme FreeBSD par exemple.
 
-# Quelques fichiers courants
+## Quelques fichiers courants
 
 Voici une liste non exhaustive des fichiers courants sur les différentes distributions Linux :
 

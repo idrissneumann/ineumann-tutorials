@@ -1,3 +1,9 @@
+---
+title: "Exercices corrigés de scripts Shell"
+sidebar_label: "Exercices shell scripts"
+description: "Exercices de scripts Shell et Bash avec leurs corrections, du niveau débutant aux niveaux plus avancés."
+---
+
 # Exercices shell scripts
 
 Entraînez-vous avec Bash (ou autres langages shell compatibles).

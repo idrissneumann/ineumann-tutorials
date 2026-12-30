@@ -1,3 +1,9 @@
+---
+title: "Éditions du cours de Shell"
+sidebar_label: "Registre des éditions du cours"
+description: "Le registre des éditions du cours de programmation Shell."
+---
+
 # Registre des éditions du cours
 
 |Version|Date      |Description des modifications                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |Auteur des modifications|
